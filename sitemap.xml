@@ -240,17 +240,17 @@
   </url>
   <url>
     <loc>https://wagbook.app/video/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/video/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/video/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/video/"/>
     <video:video>
       <video:thumbnail_loc>https://wagbook.app/assets/img/video-en.webp</video:thumbnail_loc>
-      <video:title>Wagbook – Never forget when your pet needs deworming or a vaccination again</video:title>
-      <video:description>See in a minute and a half how Wagbook reminds you of deworming, vaccinations, medication and weight for your dog, cat or rabbit.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/PjDapGCTTz8</video:player_loc>
+      <video:title>Wagbook 1.4.6: a brand new look for the pet care app</video:title>
+      <video:description>See in a minute and a half how Wagbook helps with deworming, vaccinations, the daily routine and the vet for your dog, cat or rabbit.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/scbxNIQqvrE</video:player_loc>
       <video:duration>90</video:duration>
-      <video:publication_date>2026-11-27T17:40:45-08:00</video:publication_date>
+      <video:publication_date>2026-12-10T21:00:00+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
