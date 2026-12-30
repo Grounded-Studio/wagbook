@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://wagbook.app/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/"/>
@@ -282,17 +282,17 @@
   </url>
   <url>
     <loc>https://wagbook.app/video/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://wagbook.app/video/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://kwispelboek.app/video/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wagbook.app/video/"/>
     <video:video>
       <video:thumbnail_loc>https://wagbook.app/assets/img/video-en.webp</video:thumbnail_loc>
-      <video:title>Wagbook: a day with Bommel</video:title>
-      <video:description>A day with Bommel in just over a minute: ticking off food and walks, keeping track together, the care plan, deworming, the vet and the smart tag.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/scMjZ0B5oRw</video:player_loc>
+      <video:title>Wagbook: The House, your pet comes alive on your screen</video:title>
+      <video:description>In two minutes: your own pet comes alive on your screen in The House, ticking off care and playing together, plus deworming, the calendar and the smart tag.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/1FRGvBjqyRY</video:player_loc>
       <video:duration>90</video:duration>
-      <video:publication_date>2026-12-24T18:36:00+01:00</video:publication_date>
+      <video:publication_date>2026-12-30T16:36:00+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
